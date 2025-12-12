@@ -424,10 +424,8 @@ Append-only tables ensure historical integrity.
 
 All code and data are published under permissive open-source licenses to maximize global utility.
 
-**Suggested:**
-
-- MIT or Apache-2.0 for code
-- CC-BY or CC0 for dataset exports
+- MIT 
+- CC-BY for dataset exports
 
 ## 12. Contact / Maintainers
 
